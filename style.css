@@ -71,6 +71,8 @@ nav a {
   text-decoration: none;
 }
 
+nav a.lang { margin-left: auto; }
+
 nav a[aria-current="page"] {
   background: var(--ink);
   color: #fff;
@@ -145,6 +147,14 @@ details[open] summary { border-bottom: 1px solid var(--line); }
 details > div { padding: 12px 16px 4px; }
 
 address { font-style: normal; margin: 0 0 14px; }
+
+blockquote {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border-left: 4px solid var(--leaf);
+  border-radius: 0 12px 12px 0;
+  background: var(--sand);
+}
 
 footer {
   max-width: 760px;
