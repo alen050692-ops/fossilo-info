@@ -119,6 +119,26 @@ strong { font-weight: 700; }
 
 .facts li span { display: block; font-weight: 400; font-size: 15px; color: var(--ink-soft); }
 
+.store {
+  margin: 18px 0;
+  padding: 16px 20px 18px;
+  border-radius: 16px;
+  background: #eef7ea;
+  border: 1px solid #cbe3c1;
+}
+
+.store p { margin-bottom: 12px; }
+
+.store-button {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
 .contact {
   margin: 18px 0;
   padding: 18px 20px;
@@ -167,8 +187,14 @@ footer {
 footer a { color: var(--ink-soft); margin-right: 14px; }
 
 @media (max-width: 560px) {
-  main { margin: 16px 10px 0; padding: 26px 20px 30px; border-radius: 18px; }
-  header { padding-top: 28px; }
+  main { margin: 12px 10px 0; padding: 20px 20px 30px; border-radius: 18px; }
+  header { padding: 16px 20px 0; gap: 14px; }
+  header img { width: 60px; height: 60px; border-radius: 14px; }
+  header .claim { font-size: 15px; line-height: 1.35; }
+  nav { padding: 12px 14px 0; gap: 6px; }
+  nav a { padding: 6px 10px; font-size: 14px; }
+  .lead { font-size: 17px; line-height: 1.5; }
+  .store { margin-top: 14px; }
   header .name { font-size: 28px; }
-  h1 { font-size: 26px; }
+  h1 { font-size: 24px; }
 }
